@@ -1,0 +1,93 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Lora:wght@400;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --soft-orange: #FFA07A;
+  --warm-yellow: #FFD700;
+  --gentle-green: #90EE90;
+  --light-beige: #F5F5DC;
+  --dark-gray: #333333;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--dark-gray);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+  }
+  
+  h1 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+  
+  h2 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+  
+  h3 {
+    font-size: 24px;
+    line-height: 1.4;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-orange-400 hover:bg-orange-500 text-white font-medium px-8 py-4 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105;
+  }
+  
+  .btn-secondary {
+    @apply bg-green-300 hover:bg-green-400 text-gray-800 font-medium px-6 py-3 rounded-lg shadow-md hover:shadow-lg transition-all duration-300;
+  }
+  
+  .section-container {
+    @apply max-w-6xl mx-auto px-4 py-16;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300 p-6;
+  }
+  
+  .module-card {
+    @apply bg-gradient-to-br from-yellow-50 to-orange-50 border border-orange-200 rounded-lg p-6 hover:shadow-md transition-all duration-300;
+  }
+}
+
+.hero-background {
+  background: linear-gradient(135deg, #FFA07A 0%, #FFD700 50%, #90EE90 100%);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+@media (max-width: 768px) {
+  .hero-background {
+    background-attachment: scroll;
+  }
+  
+  h1 {
+    font-size: 28px;
+  }
+  
+  h2 {
+    font-size: 24px;
+  }
+  
+  h3 {
+    font-size: 20px;
+  }
+}
